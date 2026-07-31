@@ -10,8 +10,6 @@
 
 # 📖 Table of Contents
 
-# 📖 Table of Contents
-
 - [Overview](#-overview)
 - [Objectives](#-objectives)
 - [Genetic Algorithm Workflow](#-genetic-algorithm-workflow)
